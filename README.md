@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0027-remove-element/) | Easy |
+| [0035-search-insert-position](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0066-plus-one](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0066-plus-one/) | Easy |
 | [0169-majority-element](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [0283-move-zeroes](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
@@ -145,6 +146,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0035-search-insert-position](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0069-sqrtx](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0069-sqrtx/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
