@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0035-search-insert-position](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0066-plus-one](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0066-plus-one/) | Easy |
 | [0169-majority-element](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
+| [0268-missing-number](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -38,6 +39,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0142-linked-list-cycle-ii](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0169-majority-element](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
+| [0268-missing-number](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -47,6 +49,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0015-3sum](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0015-3sum/) | Medium |
 | [0169-majority-element](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
+| [0268-missing-number](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -74,6 +77,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0066-plus-one](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0070-climbing-stairs/) | Easy |
+| [0268-missing-number](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/reetshrivastav/leetcode-solutions/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -148,8 +152,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0069-sqrtx](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0069-sqrtx/) | Easy |
+| [0268-missing-number](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0069-sqrtx/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
