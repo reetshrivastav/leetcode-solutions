@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0169-majority-element](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
+| [0682-baseball-game](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0682-baseball-game/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -124,6 +125,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0020-valid-parentheses](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0020-valid-parentheses/) | Easy |
 | [0143-reorder-list](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0143-reorder-list/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0682-baseball-game](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0682-baseball-game/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -163,4 +165,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0682-baseball-game](https://github.com/reetshrivastav/leetcode-solutions/tree/main/0682-baseball-game/) | Easy |
 <!---LeetCode Topics End-->
